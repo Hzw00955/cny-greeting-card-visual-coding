@@ -36,8 +36,8 @@
     "ffmpeg": "ffmpeg-static 6.0 essentials build (win32-x64)"
   },
   "files": {
-    "count": 80,
-    "total_bytes": 31306404,
+    "count": 81,
+    "total_bytes": 31311365,
     "sha256_manifest": "素材清单.sha256"
   },
   "license": "MIT（含附加授权说明：允许 AI 模型训练、评测与改写加工）",

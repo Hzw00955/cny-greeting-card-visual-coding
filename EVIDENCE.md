@@ -111,19 +111,19 @@ PASS 无同指纹重复单(相似度≥0.75) {"duplicates":[]}
 uniqueness: board=100, term hits=0, duplicates(≥0.75)=0
 
 $ node verify/check-hashes.mjs
-hash check: 71/71 OK
+hash check: 81/81 OK
 
 $ node verify/run-all.mjs
 -- frames exit=0 7.9s
 -- visual-diff exit=0 8.7s
--- e2e exit=0 134.4s
--- export exit=0 112.1s
--- mapping exit=0 1.3s
--- uniqueness exit=0 5.6s
+-- e2e exit=0 124.8s
+-- export exit=0 111.9s
+-- mapping exit=0 1.4s
+-- uniqueness exit=0 9.4s
 ALL: PASS — frames:OK visual-diff:OK e2e:OK export:OK mapping:OK uniqueness:OK
 ```
 
-（完整原始输出汇总见 `03_验收材料/report.json`。首次映射失败 3 项（rubric 缺 R 编号落点、缺 data/board-comparison.csv、DESIGN.md 含本地地址字样）已修复后重跑通过；重新生成 `素材清单.csv` 后复核 `hash check: 80/80 OK`。）
+（完整原始输出汇总见 `03_验收材料/report.json`。首次映射失败 3 项（rubric 缺 R 编号落点、缺 data/board-comparison.csv、DESIGN.md 含本地地址字样）已修复后重跑通过；重新生成 `素材清单.csv` 后复核 `hash check: 81/81 OK`（清单含 `package-lock.json` 锁文件，支持 `npm ci` 复现）。）
 
 ## 6. 视觉证据
 

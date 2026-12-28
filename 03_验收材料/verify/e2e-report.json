@@ -1,14 +1,14 @@
 {
   "script": "e2e.spec.mjs",
-  "ts": "2026-12-28T07:08:06.629Z",
+  "ts": "2026-12-28T07:36:33.757Z",
   "checks": [
     {
       "name": "R12_首帧就绪_≤1.5s",
       "pass": true,
       "detail": {
-        "dcl": 200.70000000298023,
-        "load": 208,
-        "firstFrameMs": 200.30000000447035
+        "dcl": 207.80000000447035,
+        "load": 211.70000000298023,
+        "firstFrameMs": 207.70000000298023
       }
     },
     {
@@ -24,7 +24,7 @@
       "name": "F2_12s播放_时间推进",
       "pass": true,
       "detail": {
-        "t": 1.2
+        "t": 1.1998
       }
     },
     {
@@ -33,7 +33,7 @@
       "detail": {
         "paused": false,
         "resumed": true,
-        "t": 1.5999000000000003
+        "t": 1.5998000000000003
       }
     },
     {
@@ -57,14 +57,14 @@
       "pass": true,
       "detail": {
         "playing": true,
-        "t": 0.30000000000000004
+        "t": 0.19994999999999982
       }
     },
     {
       "name": "F1_按幕跳转_第五幕起点8s起",
       "pass": true,
       "detail": {
-        "t": 8.183338
+        "t": 8.2
       }
     },
     {
@@ -126,7 +126,7 @@
         "duration": 12,
         "fps": 30,
         "totalFrames": 360,
-        "firstFrameMs": 172.19999999552965,
+        "firstFrameMs": 150.5,
         "overlayVisible": true,
         "storyboardItems": 6
       }
