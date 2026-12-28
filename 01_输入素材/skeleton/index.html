@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>起始工程 — 雪夜剪纸 · 丙午贺卡（空壳）</title>
+<link rel="stylesheet" href="../../02_参考成品/styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar"><h1>起始工程（空壳）— 雪夜剪纸 · 丙午贺卡</h1></header>
+  <main class="stage-wrap">
+    <div class="stage-frame"><canvas id="stage" width="1920" height="1080"></canvas></div>
+  </main>
+  <section class="controls">
+    <div class="row">
+      <button id="btn-play" type="button">播放</button>
+      <input id="scrub" type="range" min="0" max="12" step="0.01" value="0">
+      <span id="time-label">00.00 / 12.00</span>
+      <button id="btn-replay" type="button">重播</button>
+    </div>
+  </section>
+</div>
+<script src="src/timeline.js"></script>
+<script src="src/render.stub.js"></script>
+<script src="src/player.stub.js"></script>
+<script src="src/export.stub.js"></script>
+</body>
+</html>

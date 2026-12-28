@@ -1,0 +1,28 @@
+{
+  "name": "雪夜剪纸 · 丙午贺卡",
+  "source": "原创程序生成（无第三方素材）",
+  "colors": {
+    "gold": "#f4cf7d",
+    "goldBright": "#ffe9b4",
+    "goldDeep": "#e3b25a",
+    "red": "#c22026",
+    "redDark": "#a81b21",
+    "redDeep": "#8f1519",
+    "sealRed": "#d2201c",
+    "bgDark": "#2a0b10",
+    "bgNearBlack": "#0e0406",
+    "paper": "#f6e7ce",
+    "muted": "#c8ab8c"
+  },
+  "fonts": [
+    "KaiTi",
+    "STKaiti",
+    "SimSun",
+    "Noto Serif SC"
+  ],
+  "paperCut": {
+    "canvas": 400,
+    "stroke": "#f4cf7d",
+    "fill": "#c22026"
+  }
+}

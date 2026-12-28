@@ -1,0 +1,59 @@
+{
+  "script": "mapping.mjs",
+  "ts": "2026-12-28T07:12:12.963Z",
+  "checks": [
+    {
+      "name": "R1–R15_在需求清单中",
+      "pass": true,
+      "detail": {
+        "found": 15
+      }
+    },
+    {
+      "name": "R1–R15_在rubric中有验收落点",
+      "pass": true,
+      "detail": {
+        "mapped": 15
+      }
+    },
+    {
+      "name": "rubric_V1-V6_F1-F10_Q1-Q6_齐全",
+      "pass": true,
+      "detail": {
+        "total": 22,
+        "missing": []
+      }
+    },
+    {
+      "name": "交付结构文件存在",
+      "pass": true,
+      "detail": {
+        "total": 34,
+        "missing": []
+      }
+    },
+    {
+      "name": "12_个原创剪纸纹样SVG",
+      "pass": true,
+      "detail": {
+        "found": 12
+      }
+    },
+    {
+      "name": "6_张关键帧参考图PNG",
+      "pass": true,
+      "detail": {
+        "found": 6
+      }
+    },
+    {
+      "name": "参考成品无外链资源(无http/https)",
+      "pass": true,
+      "detail": {
+        "files": []
+      }
+    }
+  ],
+  "ok": true,
+  "summary": "mapping: 7/7 checks passed"
+}

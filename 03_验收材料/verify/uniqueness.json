@@ -1,0 +1,42 @@
+{
+  "script": "uniqueness.mjs",
+  "ts": "2026-12-28T07:12:14.429Z",
+  "own": {
+    "id": "B1-12443",
+    "scene": "节日贺卡",
+    "type": "代码生成视频",
+    "difficulty": "专家",
+    "title": "雪夜剪纸 · 丙午贺卡",
+    "fingerprint": [
+      "节日贺卡",
+      "代码生成视频",
+      "雪夜剪纸",
+      "丙午贺卡",
+      "窗花",
+      "贺卡",
+      "Canvas 2D",
+      "12 秒"
+    ]
+  },
+  "checks": [
+    {
+      "name": "公开任务板可访问或已有快照",
+      "pass": true,
+      "detail": {
+        "count": 100
+      }
+    },
+    {
+      "name": "无同指纹重复单(相似度≥0.75)",
+      "pass": true,
+      "detail": {
+        "duplicates": []
+      }
+    }
+  ],
+  "ok": true,
+  "boardCount": 100,
+  "matches": [],
+  "verdict": "unique",
+  "summary": "uniqueness: board=100, term hits=0, duplicates(≥0.75)=0"
+}

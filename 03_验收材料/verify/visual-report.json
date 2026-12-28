@@ -1,0 +1,82 @@
+{
+  "script": "visual-diff.mjs",
+  "ts": "2026-12-28T07:07:57.952Z",
+  "threshold": 0.015,
+  "checks": [
+    {
+      "id": "kf1",
+      "t": 1,
+      "act": 1,
+      "title": "窗花初临",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    },
+    {
+      "id": "kf2",
+      "t": 3,
+      "act": 2,
+      "title": "灯火可亲",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    },
+    {
+      "id": "kf3",
+      "t": 5,
+      "act": 3,
+      "title": "雪落庭院",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    },
+    {
+      "id": "kf4",
+      "t": 7,
+      "act": 4,
+      "title": "烟花绽放",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    },
+    {
+      "id": "kf5",
+      "t": 9,
+      "act": 5,
+      "title": "贺词落款",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    },
+    {
+      "id": "kf6",
+      "t": 10.9,
+      "act": 6,
+      "title": "封面定格",
+      "w": 1920,
+      "h": 1080,
+      "diff": 0,
+      "total": 2073600,
+      "ratio": 0,
+      "pass": true
+    }
+  ],
+  "ok": true,
+  "summary": "keyframe visual diff: 6/6 within 1.5%",
+  "console_errors": []
+}

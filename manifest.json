@@ -1,0 +1,48 @@
+{
+  "name": "雪夜剪纸 · 丙午贺卡 — Visual Coding 代码生成视频题包",
+  "version": "1.0",
+  "created": "2026-12-28",
+  "task": {
+    "platform_task_id": 12443,
+    "platform_bid_id": 175724,
+    "title": "[客户代发] B1 Visual Coding 代码生成视频·节日贺卡·专家·#03432（平台托管 $110）",
+    "scene": "节日贺卡",
+    "type": "代码生成视频",
+    "difficulty": "专家",
+    "price_cents": 10600
+  },
+  "deliverable": {
+    "title": "雪夜剪纸 · 丙午贺卡（12 秒 · 1920×1080 · 30fps）",
+    "parts": [
+      "00_需求.md 原始需求（R1–R15）",
+      "01_输入素材/（storyboard + 6 张关键帧 + 12 个原创剪纸 SVG + palette.json + skeleton + docs）",
+      "02_参考成品/（index.html + src/*.js + styles.css + DESIGN.md + AI开发轨迹.md + export/preview.mp4）",
+      "03_验收材料/（rubric.md + verify/*.mjs + golden + data + report.json）"
+    ],
+    "acceptance_criteria": [
+      "AC1 四部分齐全放在一个仓库目录",
+      "AC2 参考成品干净环境启动运行、逐条对应、达可交付水准",
+      "AC3 rubric 视觉/功能/定量各有可判定的是/否条件（V1–V6 / F1–F10 / Q1–Q6）",
+      "AC4 素材来源与授权说明（覆盖 AI 训练并允许改写）",
+      "AC5 属指定场景与题型，不与其他单重复"
+    ]
+  },
+  "environment": {
+    "os": "Windows 11",
+    "node": "v24.9.0",
+    "npm": "10.x",
+    "browser": "Microsoft Edge 159 (Playwright, 可用 Chromium)",
+    "python": "3.13",
+    "ffmpeg": "ffmpeg-static 6.0 essentials build (win32-x64)"
+  },
+  "files": {
+    "count": 80,
+    "total_bytes": 31306404,
+    "sha256_manifest": "素材清单.sha256"
+  },
+  "license": "MIT（含附加授权说明：允许 AI 模型训练、评测与改写加工）",
+  "evidence": [
+    "EVIDENCE.md",
+    "03_验收材料/report.json"
+  ]
+}

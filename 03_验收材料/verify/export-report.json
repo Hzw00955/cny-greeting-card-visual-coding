@@ -1,0 +1,97 @@
+{
+  "script": "export.mjs",
+  "ts": "2026-12-28T07:10:20.973Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "browser_zip_probe_6_frames",
+      "pass": true,
+      "frames": 6,
+      "width": 1920,
+      "height": 1080,
+      "zipBytes": 13371718,
+      "entries": [
+        {
+          "name": "frames/frame_0000.png",
+          "bytes": 2223315
+        },
+        {
+          "name": "frames/frame_0001.png",
+          "bytes": 2224197
+        },
+        {
+          "name": "frames/frame_0002.png",
+          "bytes": 2227220
+        },
+        {
+          "name": "frames/frame_0003.png",
+          "bytes": 2229781
+        },
+        {
+          "name": "frames/frame_0004.png",
+          "bytes": 2231072
+        },
+        {
+          "name": "frames/frame_0005.png",
+          "bytes": 2235403
+        }
+      ]
+    },
+    {
+      "name": "frames_count_360",
+      "pass": true,
+      "files": 360,
+      "total": 360,
+      "fps": 30,
+      "bytes": 801792861
+    },
+    {
+      "name": "frames_all_1920x1080",
+      "pass": true,
+      "bad": []
+    },
+    {
+      "name": "frames_naming_sequential",
+      "pass": true,
+      "first": "frame_0000.png",
+      "last": "frame_0359.png"
+    },
+    {
+      "name": "ffmpeg_exit_0",
+      "pass": true,
+      "status": 0,
+      "size": 2803282,
+      "stderr": ""
+    },
+    {
+      "name": "mp4_duration_12.0s±0.1",
+      "pass": true,
+      "duration": 12,
+      "parsed": "Duration: 00:00:12.00"
+    },
+    {
+      "name": "mp4_h264_yuv420p_1920x1080",
+      "pass": true,
+      "videoLine": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1865 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+    },
+    {
+      "name": "mp4_fps_30",
+      "pass": true,
+      "fps": 30
+    },
+    {
+      "name": "mp4_full_decode_ok",
+      "pass": true,
+      "status": 0,
+      "stderr": ""
+    },
+    {
+      "name": "console_errors_0",
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "summary": "export: 10/10 checks passed",
+  "framesBytes": 801792861,
+  "mp4Bytes": 2803282
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>雪夜剪纸 · 丙午贺卡 — 12 秒纯代码动画</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="seal-mini" aria-hidden="true">丙午</span>
+      <div class="brand-text">
+        <h1>雪夜剪纸 · 丙午贺卡</h1>
+        <p>12 秒 · 1920×1080 · 30fps · Canvas2D 纯代码生成</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="btn-help" type="button" class="ghost-btn">快捷键 H</button>
+    </div>
+  </header>
+
+  <main class="stage-wrap">
+    <div class="stage-frame">
+      <canvas id="stage" width="1920" height="1080" aria-label="雪夜剪纸·丙午贺卡 12 秒动画画布"></canvas>
+      <section id="static-overlay" class="static-overlay" hidden aria-label="静态封面与六幕分镜">
+        <p class="static-note">已按系统「减少动态效果」偏好显示静态封面 · 按播放或拖动进度可手动观看</p>
+        <ol class="storyboard">
+          <li><b>第一幕 0–2s 窗花初临</b><span>腊月廿八，剪一幅窗花，贴在窗上</span></li>
+          <li><b>第二幕 2–4s 灯火可亲</b><span>一盏红灯，照见归期</span></li>
+          <li><b>第三幕 4–6s 雪落庭院</b><span>瑞雪丰年，庭院静好</span></li>
+          <li><b>第四幕 6–8s 烟花绽放</b><span>岁岁平安，爆竹声里</span></li>
+          <li><b>第五幕 8–10s 贺词落款</b><span>丙午新春，马到成功</span></li>
+          <li><b>第六幕 10–12s 封面定格</b><span>雪夜剪纸 · 丙午贺卡</span></li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <section class="controls" aria-label="播放与导出控制">
+    <div class="row">
+      <button id="btn-play" type="button" class="primary-btn">播放</button>
+      <input id="scrub" type="range" min="0" max="12" step="0.01" value="0" aria-label="播放进度">
+      <span id="time-label" class="time-label">00.00 / 12.00</span>
+      <button id="btn-replay" type="button" class="ghost-btn">重播 R</button>
+    </div>
+    <div class="row acts-row">
+      <div id="act-buttons" class="act-buttons" role="group" aria-label="按幕跳转"></div>
+    </div>
+    <div class="row export-row">
+      <label class="export-label" for="export-res">导出分辨率</label>
+      <select id="export-res">
+        <option value="1920x1080" selected>1920×1080（默认）</option>
+        <option value="1280x720">1280×720</option>
+      </select>
+      <button id="btn-export" type="button" class="primary-btn">导出 PNG 序列（360 帧 ZIP）</button>
+      <button id="btn-cancel-export" type="button" class="warn-btn" hidden>取消导出</button>
+      <progress id="export-progress" max="360" value="0" hidden></progress>
+      <span id="export-status" class="export-status" role="status"></span>
+    </div>
+  </section>
+
+  <aside id="help-panel" class="help-panel" hidden aria-label="快捷键说明">
+    <button id="btn-help-close" type="button" class="ghost-btn close-btn">关闭</button>
+    <h2>快捷键</h2>
+    <dl>
+      <dt>空格</dt><dd>播放 / 暂停</dd>
+      <dt>← / →</dt><dd>上一幕 / 下一幕</dd>
+      <dt>Home / End</dt><dd>首帧 / 末帧</dd>
+      <dt>R</dt><dd>从 0 秒重播</dd>
+      <dt>H / ?</dt><dd>打开或关闭本面板</dd>
+      <dt>Esc</dt><dd>关闭本面板</dd>
+    </dl>
+    <p class="help-note">导出：浏览器内把 360 帧 PNG 打包为 ZIP 下载；MP4 由 <code>node verify/export.mjs</code> 用 ffmpeg-static 合成。</p>
+  </aside>
+
+  <script src="src/prng.js"></script>
+  <script src="src/timeline.js"></script>
+  <script src="src/scenes/common.js"></script>
+  <script src="src/scenes/scene1_window.js"></script>
+  <script src="src/scenes/scene2_lantern.js"></script>
+  <script src="src/scenes/scene3_snow.js"></script>
+  <script src="src/scenes/scene4_fireworks.js"></script>
+  <script src="src/scenes/scene5_blessing.js"></script>
+  <script src="src/scenes/scene6_cover.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/export.js"></script>
+  <script src="src/player.js"></script>
+</div>
+</body>
+</html>

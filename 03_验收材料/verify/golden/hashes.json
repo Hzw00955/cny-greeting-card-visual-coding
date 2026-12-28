@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "algorithm": "sha256",
+  "note": "t 单位秒；对 1920×1080 canvas 的 toDataURL(image/png) 原始字节哈希。",
+  "env": {
+    "platform": "win32",
+    "node": "v24.9.0",
+    "browser": "chromium/edge (playwright)"
+  },
+  "entries": [
+    {
+      "t": 0,
+      "sha256": "6bf97523c9d9aac2f1d726f869076ebf523e751a5a681d5ec597256cc9497a52",
+      "bytes": 2608493
+    },
+    {
+      "t": 2,
+      "sha256": "9d8704f4824a2aefed785ec4a48ca6fec64fee2d83283a8842e453d0275d960c",
+      "bytes": 2410042
+    },
+    {
+      "t": 4,
+      "sha256": "32cd014f464fb8d06c8ca9cc644803a5e30134c9c5862ea478c6af0d6184fe25",
+      "bytes": 1945468
+    },
+    {
+      "t": 6,
+      "sha256": "12897802c9435b5e8b829b48fe4259ab5fe69ca627d59507d1b492c768296a62",
+      "bytes": 1923811
+    },
+    {
+      "t": 8,
+      "sha256": "b402673199793ad990e23c159db85849b673e8ef627fea38e4189e198c003fe5",
+      "bytes": 1370653
+    },
+    {
+      "t": 10,
+      "sha256": "b5e15cc1836d1d038bafc3a2c346e5e763446d13feab946c32c7fa8828973dee",
+      "bytes": 2426061
+    },
+    {
+      "t": 11.9667,
+      "sha256": "984baee951840ba0830111a372015df2b077eacb3e20f8eebbcea53ef34db088",
+      "bytes": 2522333
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "script": "frames.mjs",
+  "init": false,
+  "ts": "2026-12-28T07:07:51.723Z",
+  "checks": [
+    {
+      "t": 0,
+      "sha256": "6bf97523c9d9aac2f1d726f869076ebf523e751a5a681d5ec597256cc9497a52",
+      "golden": "6bf97523c9d9aac2f1d726f869076ebf523e751a5a681d5ec597256cc9497a52",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 2608493
+    },
+    {
+      "t": 2,
+      "sha256": "9d8704f4824a2aefed785ec4a48ca6fec64fee2d83283a8842e453d0275d960c",
+      "golden": "9d8704f4824a2aefed785ec4a48ca6fec64fee2d83283a8842e453d0275d960c",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 2410042
+    },
+    {
+      "t": 4,
+      "sha256": "32cd014f464fb8d06c8ca9cc644803a5e30134c9c5862ea478c6af0d6184fe25",
+      "golden": "32cd014f464fb8d06c8ca9cc644803a5e30134c9c5862ea478c6af0d6184fe25",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 1945468
+    },
+    {
+      "t": 6,
+      "sha256": "12897802c9435b5e8b829b48fe4259ab5fe69ca627d59507d1b492c768296a62",
+      "golden": "12897802c9435b5e8b829b48fe4259ab5fe69ca627d59507d1b492c768296a62",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 1923811
+    },
+    {
+      "t": 8,
+      "sha256": "b402673199793ad990e23c159db85849b673e8ef627fea38e4189e198c003fe5",
+      "golden": "b402673199793ad990e23c159db85849b673e8ef627fea38e4189e198c003fe5",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 1370653
+    },
+    {
+      "t": 10,
+      "sha256": "b5e15cc1836d1d038bafc3a2c346e5e763446d13feab946c32c7fa8828973dee",
+      "golden": "b5e15cc1836d1d038bafc3a2c346e5e763446d13feab946c32c7fa8828973dee",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 2426061
+    },
+    {
+      "t": 11.9667,
+      "sha256": "984baee951840ba0830111a372015df2b077eacb3e20f8eebbcea53ef34db088",
+      "golden": "984baee951840ba0830111a372015df2b077eacb3e20f8eebbcea53ef34db088",
+      "match_load1": true,
+      "match_load2": true,
+      "bytes": 2522333
+    }
+  ],
+  "ok": true,
+  "summary": "frames determinism: 7/7 golden match (reload 7/7)",
+  "console_errors": []
+}

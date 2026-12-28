@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "file": "pattern-01.svg",
+      "kind": "rosette",
+      "name": "团花·福"
+    },
+    {
+      "file": "pattern-02.svg",
+      "kind": "lotus",
+      "name": "莲花·和"
+    },
+    {
+      "file": "pattern-03.svg",
+      "kind": "snowflake",
+      "name": "雪花·瑞"
+    },
+    {
+      "file": "pattern-04.svg",
+      "kind": "lantern",
+      "name": "灯笼·暖"
+    },
+    {
+      "file": "pattern-05.svg",
+      "kind": "cloud",
+      "name": "祥云·吉"
+    },
+    {
+      "file": "pattern-06.svg",
+      "kind": "horse",
+      "name": "生肖马·丙午"
+    },
+    {
+      "file": "pattern-07.svg",
+      "kind": "seal",
+      "name": "朱印·大吉"
+    },
+    {
+      "file": "pattern-08.svg",
+      "kind": "window",
+      "name": "窗格·春"
+    },
+    {
+      "file": "pattern-09.svg",
+      "kind": "firework",
+      "name": "烟花·喜"
+    },
+    {
+      "file": "pattern-10.svg",
+      "kind": "rosette",
+      "name": "团花·八瓣"
+    },
+    {
+      "file": "pattern-11.svg",
+      "kind": "snowflake",
+      "name": "雪花·六出"
+    },
+    {
+      "file": "pattern-12.svg",
+      "kind": "cloud",
+      "name": "祥云·如意"
+    }
+  ]
+}

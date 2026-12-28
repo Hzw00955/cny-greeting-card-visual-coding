@@ -1,0 +1,544 @@
+{
+  "ts": "2026-12-28T07:07:48.656Z",
+  "ok": true,
+  "runs": [
+    {
+      "name": "frames",
+      "file": "frames.mjs",
+      "exit": 0,
+      "seconds": 7.9,
+      "pass": true,
+      "summary": "frames determinism: 7/7 golden match (reload 7/7)"
+    },
+    {
+      "name": "visual-diff",
+      "file": "visual-diff.mjs",
+      "exit": 0,
+      "seconds": 8.7,
+      "pass": true,
+      "summary": "keyframe visual diff: 6/6 within 1.5%"
+    },
+    {
+      "name": "e2e",
+      "file": "e2e.spec.mjs",
+      "exit": 0,
+      "seconds": 134.4,
+      "pass": true,
+      "summary": "e2e: 16/16 passed"
+    },
+    {
+      "name": "export",
+      "file": "export.mjs",
+      "exit": 0,
+      "seconds": 112.1,
+      "pass": true,
+      "summary": "export: 10/10 checks passed"
+    },
+    {
+      "name": "mapping",
+      "file": "mapping.mjs",
+      "exit": 0,
+      "seconds": 1.3,
+      "pass": true,
+      "summary": "mapping: 7/7 checks passed"
+    },
+    {
+      "name": "uniqueness",
+      "file": "uniqueness.mjs",
+      "exit": 0,
+      "seconds": 5.6,
+      "pass": true,
+      "summary": "uniqueness: board=100, term hits=0, duplicates(≥0.75)=0"
+    }
+  ],
+  "reports": {
+    "frames": {
+      "script": "frames.mjs",
+      "init": false,
+      "ts": "2026-12-28T07:07:51.723Z",
+      "checks": [
+        {
+          "t": 0,
+          "sha256": "6bf97523c9d9aac2f1d726f869076ebf523e751a5a681d5ec597256cc9497a52",
+          "golden": "6bf97523c9d9aac2f1d726f869076ebf523e751a5a681d5ec597256cc9497a52",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 2608493
+        },
+        {
+          "t": 2,
+          "sha256": "9d8704f4824a2aefed785ec4a48ca6fec64fee2d83283a8842e453d0275d960c",
+          "golden": "9d8704f4824a2aefed785ec4a48ca6fec64fee2d83283a8842e453d0275d960c",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 2410042
+        },
+        {
+          "t": 4,
+          "sha256": "32cd014f464fb8d06c8ca9cc644803a5e30134c9c5862ea478c6af0d6184fe25",
+          "golden": "32cd014f464fb8d06c8ca9cc644803a5e30134c9c5862ea478c6af0d6184fe25",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 1945468
+        },
+        {
+          "t": 6,
+          "sha256": "12897802c9435b5e8b829b48fe4259ab5fe69ca627d59507d1b492c768296a62",
+          "golden": "12897802c9435b5e8b829b48fe4259ab5fe69ca627d59507d1b492c768296a62",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 1923811
+        },
+        {
+          "t": 8,
+          "sha256": "b402673199793ad990e23c159db85849b673e8ef627fea38e4189e198c003fe5",
+          "golden": "b402673199793ad990e23c159db85849b673e8ef627fea38e4189e198c003fe5",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 1370653
+        },
+        {
+          "t": 10,
+          "sha256": "b5e15cc1836d1d038bafc3a2c346e5e763446d13feab946c32c7fa8828973dee",
+          "golden": "b5e15cc1836d1d038bafc3a2c346e5e763446d13feab946c32c7fa8828973dee",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 2426061
+        },
+        {
+          "t": 11.9667,
+          "sha256": "984baee951840ba0830111a372015df2b077eacb3e20f8eebbcea53ef34db088",
+          "golden": "984baee951840ba0830111a372015df2b077eacb3e20f8eebbcea53ef34db088",
+          "match_load1": true,
+          "match_load2": true,
+          "bytes": 2522333
+        }
+      ],
+      "ok": true,
+      "summary": "frames determinism: 7/7 golden match (reload 7/7)",
+      "console_errors": []
+    },
+    "visual-diff": {
+      "script": "visual-diff.mjs",
+      "ts": "2026-12-28T07:07:57.952Z",
+      "threshold": 0.015,
+      "checks": [
+        {
+          "id": "kf1",
+          "t": 1,
+          "act": 1,
+          "title": "窗花初临",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        },
+        {
+          "id": "kf2",
+          "t": 3,
+          "act": 2,
+          "title": "灯火可亲",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        },
+        {
+          "id": "kf3",
+          "t": 5,
+          "act": 3,
+          "title": "雪落庭院",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        },
+        {
+          "id": "kf4",
+          "t": 7,
+          "act": 4,
+          "title": "烟花绽放",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        },
+        {
+          "id": "kf5",
+          "t": 9,
+          "act": 5,
+          "title": "贺词落款",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        },
+        {
+          "id": "kf6",
+          "t": 10.9,
+          "act": 6,
+          "title": "封面定格",
+          "w": 1920,
+          "h": 1080,
+          "diff": 0,
+          "total": 2073600,
+          "ratio": 0,
+          "pass": true
+        }
+      ],
+      "ok": true,
+      "summary": "keyframe visual diff: 6/6 within 1.5%",
+      "console_errors": []
+    },
+    "e2e": {
+      "script": "e2e.spec.mjs",
+      "ts": "2026-12-28T07:08:06.629Z",
+      "checks": [
+        {
+          "name": "R12_首帧就绪_≤1.5s",
+          "pass": true,
+          "detail": {
+            "dcl": 200.70000000298023,
+            "load": 208,
+            "firstFrameMs": 200.30000000447035
+          }
+        },
+        {
+          "name": "F2_自动播放_playing=true",
+          "pass": true,
+          "detail": {
+            "playing": true,
+            "reduced": false,
+            "t": 0.5
+          }
+        },
+        {
+          "name": "F2_12s播放_时间推进",
+          "pass": true,
+          "detail": {
+            "t": 1.2
+          }
+        },
+        {
+          "name": "F3_空格暂停并恢复",
+          "pass": true,
+          "detail": {
+            "paused": false,
+            "resumed": true,
+            "t": 1.5999000000000003
+          }
+        },
+        {
+          "name": "F3_键盘_右左切幕",
+          "pass": true,
+          "detail": {
+            "right": 2,
+            "left": 0
+          }
+        },
+        {
+          "name": "F3_键盘_Home0_End12",
+          "pass": true,
+          "detail": {
+            "home": 0,
+            "end": 12
+          }
+        },
+        {
+          "name": "F3_键盘_R重播",
+          "pass": true,
+          "detail": {
+            "playing": true,
+            "t": 0.30000000000000004
+          }
+        },
+        {
+          "name": "F1_按幕跳转_第五幕起点8s起",
+          "pass": true,
+          "detail": {
+            "t": 8.183338
+          }
+        },
+        {
+          "name": "F2_进度拖动到6.5s并暂停",
+          "pass": true,
+          "detail": {
+            "t": 6.5,
+            "playing": false
+          }
+        },
+        {
+          "name": "R15_t越界夹紧_0到12",
+          "pass": true,
+          "detail": {
+            "lo": 0,
+            "hi": 12
+          }
+        },
+        {
+          "name": "R15_12s循环10次渲染无异常",
+          "pass": true,
+          "detail": {
+            "ok": true,
+            "t": 12
+          }
+        },
+        {
+          "name": "F9_导出可取消_cancelled",
+          "pass": true,
+          "detail": {
+            "outcome": "cancelled"
+          }
+        },
+        {
+          "name": "F5_900px视口_16比9自适应无横向溢出",
+          "pass": true,
+          "detail": {
+            "w": 856,
+            "h": 481.5,
+            "ratio": 1.7777777777777777,
+            "scrollW": 900,
+            "clientW": 900
+          }
+        },
+        {
+          "name": "Q5_console_errors=0（主会话）",
+          "pass": true,
+          "detail": []
+        },
+        {
+          "name": "F6_reduced-motion_静态封面+分镜_不自动播放",
+          "pass": true,
+          "detail": {
+            "t": 10.9,
+            "playing": false,
+            "reduced": true,
+            "overlayShown": true,
+            "exporting": false,
+            "duration": 12,
+            "fps": 30,
+            "totalFrames": 360,
+            "firstFrameMs": 172.19999999552965,
+            "overlayVisible": true,
+            "storyboardItems": 6
+          }
+        },
+        {
+          "name": "Q5_console_errors=0（reduced）",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "ok": true,
+      "summary": "e2e: 16/16 passed"
+    },
+    "export": {
+      "script": "export.mjs",
+      "ts": "2026-12-28T07:10:20.973Z",
+      "ok": true,
+      "checks": [
+        {
+          "name": "browser_zip_probe_6_frames",
+          "pass": true,
+          "frames": 6,
+          "width": 1920,
+          "height": 1080,
+          "zipBytes": 13371718,
+          "entries": [
+            {
+              "name": "frames/frame_0000.png",
+              "bytes": 2223315
+            },
+            {
+              "name": "frames/frame_0001.png",
+              "bytes": 2224197
+            },
+            {
+              "name": "frames/frame_0002.png",
+              "bytes": 2227220
+            },
+            {
+              "name": "frames/frame_0003.png",
+              "bytes": 2229781
+            },
+            {
+              "name": "frames/frame_0004.png",
+              "bytes": 2231072
+            },
+            {
+              "name": "frames/frame_0005.png",
+              "bytes": 2235403
+            }
+          ]
+        },
+        {
+          "name": "frames_count_360",
+          "pass": true,
+          "files": 360,
+          "total": 360,
+          "fps": 30,
+          "bytes": 801792861
+        },
+        {
+          "name": "frames_all_1920x1080",
+          "pass": true,
+          "bad": []
+        },
+        {
+          "name": "frames_naming_sequential",
+          "pass": true,
+          "first": "frame_0000.png",
+          "last": "frame_0359.png"
+        },
+        {
+          "name": "ffmpeg_exit_0",
+          "pass": true,
+          "status": 0,
+          "size": 2803282,
+          "stderr": ""
+        },
+        {
+          "name": "mp4_duration_12.0s±0.1",
+          "pass": true,
+          "duration": 12,
+          "parsed": "Duration: 00:00:12.00"
+        },
+        {
+          "name": "mp4_h264_yuv420p_1920x1080",
+          "pass": true,
+          "videoLine": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1865 kb/s, 30 fps, 30 tbr, 15360 tbn (default)"
+        },
+        {
+          "name": "mp4_fps_30",
+          "pass": true,
+          "fps": 30
+        },
+        {
+          "name": "mp4_full_decode_ok",
+          "pass": true,
+          "status": 0,
+          "stderr": ""
+        },
+        {
+          "name": "console_errors_0",
+          "pass": true,
+          "errors": []
+        }
+      ],
+      "summary": "export: 10/10 checks passed",
+      "framesBytes": 801792861,
+      "mp4Bytes": 2803282
+    },
+    "mapping": {
+      "script": "mapping.mjs",
+      "ts": "2026-12-28T07:12:12.963Z",
+      "checks": [
+        {
+          "name": "R1–R15_在需求清单中",
+          "pass": true,
+          "detail": {
+            "found": 15
+          }
+        },
+        {
+          "name": "R1–R15_在rubric中有验收落点",
+          "pass": true,
+          "detail": {
+            "mapped": 15
+          }
+        },
+        {
+          "name": "rubric_V1-V6_F1-F10_Q1-Q6_齐全",
+          "pass": true,
+          "detail": {
+            "total": 22,
+            "missing": []
+          }
+        },
+        {
+          "name": "交付结构文件存在",
+          "pass": true,
+          "detail": {
+            "total": 34,
+            "missing": []
+          }
+        },
+        {
+          "name": "12_个原创剪纸纹样SVG",
+          "pass": true,
+          "detail": {
+            "found": 12
+          }
+        },
+        {
+          "name": "6_张关键帧参考图PNG",
+          "pass": true,
+          "detail": {
+            "found": 6
+          }
+        },
+        {
+          "name": "参考成品无外链资源(无http/https)",
+          "pass": true,
+          "detail": {
+            "files": []
+          }
+        }
+      ],
+      "ok": true,
+      "summary": "mapping: 7/7 checks passed"
+    },
+    "uniqueness": {
+      "script": "uniqueness.mjs",
+      "ts": "2026-12-28T07:12:14.429Z",
+      "own": {
+        "id": "B1-12443",
+        "scene": "节日贺卡",
+        "type": "代码生成视频",
+        "difficulty": "专家",
+        "title": "雪夜剪纸 · 丙午贺卡",
+        "fingerprint": [
+          "节日贺卡",
+          "代码生成视频",
+          "雪夜剪纸",
+          "丙午贺卡",
+          "窗花",
+          "贺卡",
+          "Canvas 2D",
+          "12 秒"
+        ]
+      },
+      "checks": [
+        {
+          "name": "公开任务板可访问或已有快照",
+          "pass": true,
+          "detail": {
+            "count": 100
+          }
+        },
+        {
+          "name": "无同指纹重复单(相似度≥0.75)",
+          "pass": true,
+          "detail": {
+            "duplicates": []
+          }
+        }
+      ],
+      "ok": true,
+      "boardCount": 100,
+      "matches": [],
+      "verdict": "unique",
+      "summary": "uniqueness: board=100, term hits=0, duplicates(≥0.75)=0"
+    }
+  }
+}

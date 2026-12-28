@@ -1,0 +1,10 @@
+node_modules/
+03_验收材料/node_modules/
+03_验收材料/output/
+03_验收材料/output_export.log
+03_验收材料/verify/_*.py
+03_验收材料/verify/*_tmp.py
+*.zip
+*.log
+.DS_Store
+Thumbs.db
